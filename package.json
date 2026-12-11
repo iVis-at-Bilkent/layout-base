@@ -3,9 +3,10 @@
   "version": "2.0.0",
   "description": "Basic layout model and some utilities for Cytoscape.js layout extensions",
   "main": "layout-base.js",
+  "module": "layout-base.mjs",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "cross-env NODE_ENV=production webpack"
+    "build": "cross-env NODE_ENV=production webpack && rollup -c"
   },
   "repository": {
     "type": "git",
@@ -18,20 +19,25 @@
   },
   "homepage": "https://github.com/iVis-at-Bilkent/layout-base#readme",
   "devDependencies": {
-    "babel-core": "^6.24.1",
-    "babel-loader": "^7.0.0",
-    "babel-preset-env": "^1.5.1",
+    "@babel/core": "^7.28.0",
+    "@babel/plugin-transform-strict-mode": "^7.29.17",
+    "@babel/preset-env": "^7.28.0",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-commonjs": "^29.1.0",
+    "babel-loader": "^9.2.1",
     "camelcase": "^4.1.0",
     "cpy-cli": "^1.0.1",
     "cross-env": "^5.1.6",
     "eslint": "^3.19.0",
+    "forever": "^0.15.3",
     "gh-pages": "^1.1.0",
     "npm-run-all": "^4.1.2",
     "rimraf": "^2.6.2",
+    "rollup": "^4.70.0",
     "update": "^0.7.4",
     "updater-license": "^1.0.0",
-    "forever": "^0.15.3",
-    "webpack": "^2.6.1",
-    "webpack-dev-server": "^2.4.5"
+    "webpack": "^5.111.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
   }
 }
